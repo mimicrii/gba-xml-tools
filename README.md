@@ -35,7 +35,7 @@ docker compose up -d
 Die XML-Dateien der Qualitätsberichte können vom G-BA heruntergeladen werden:
 - [G-BA Qualitätsberichte](https://www.g-ba-qualitaetsberichte.de/)
 
-Legen Sie die XML-Dateien in `data/xml/` ab.
+Für den Import werden die Dateien in `data/xml/` abgelegt.
 
 ## Verwendung
 
@@ -57,7 +57,7 @@ uv run gba-import --xsd Berichtsjahr-2023_XML-Schema-C1.xsd
 
 ### Geocoding
 
-Krankenhaus-Adressen mit Koordinaten anreichern (für Kartenvisualisierung):
+Krankenhaus-Adressen mit Koordinaten anreichern:
 
 ```bash
 # Alle Krankenhäuser geocodieren (~30 Minuten)

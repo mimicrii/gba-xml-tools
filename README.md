@@ -33,7 +33,7 @@ docker compose up -d
 ## Daten beschaffen
 
 Die XML-Dateien der Qualitätsberichte können vom G-BA heruntergeladen werden:
-- [G-BA Qualitätsberichte](https://www.g-ba-qualitaetsberichte.de/)
+- [G-BA Qualitätsberichte](https://www.g-ba.de/themen/qualitaetssicherung/datenerhebung-zur-qualitaetssicherung/datenerhebung-qualitaetsbericht/)
 
 Für den Import werden die Dateien in `data/xml/` abgelegt.
 

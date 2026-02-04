@@ -1,5 +1,5 @@
 [project]
-name = "gba-parser"
+name = "gba-xml-tools"
 version = "0.1.0"
 description = "Parser for GBA Qualitätsberichte XML files"
 readme = "README.md"

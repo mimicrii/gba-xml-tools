@@ -22,7 +22,7 @@ def create_geocoder() -> RateLimiter:
         RateLimiter wrapping Nominatim with 1 request/second limit.
     """
     geolocator = Nominatim(
-        user_agent="gba-qualitaetsbericht-parser/1.0 (https://github.com/gba-parser)",
+        user_agent="gba-xml-tools/1.0 (https://github.com/gba-xml-tools)",
         timeout=10
     )
     # Nominatim requires max 1 request per second

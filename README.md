@@ -1,4 +1,4 @@
-# GBA Qualitätsbericht XML Parser
+# gba-xml-tools
 
 Parser für **G-BA Qualitätsberichte** (Gemeinsamer Bundesausschuss) im XML-Format mit Import in PostgreSQL.
 

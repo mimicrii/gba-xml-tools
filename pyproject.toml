@@ -1,0 +1,23 @@
+[project]
+name = "gba-parser"
+version = "0.1.0"
+description = "Parser for GBA Qualitätsberichte XML files"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "sqlalchemy>=2.0",
+    "psycopg2-binary>=2.9",
+    "lxml>=5.0",
+    "openpyxl>=3.1.5",
+    "geopy>=2.4",
+]
+
+[project.scripts]
+gba-import = "gba_parser.importer:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/gba_parser"]

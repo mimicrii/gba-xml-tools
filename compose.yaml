@@ -1,0 +1,20 @@
+services:
+  postgres:
+    image: postgres:17
+    container_name: gba-postgres
+    environment:
+      POSTGRES_USER: gba
+      POSTGRES_PASSWORD: gba_secret
+      POSTGRES_DB: qualitaetsberichte
+    ports:
+      - "5432:5432"
+    volumes:
+      - gba_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U gba -d qualitaetsberichte"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  gba_data:

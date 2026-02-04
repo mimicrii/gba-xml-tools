@@ -37,7 +37,7 @@ ENV/
 Thumbs.db
 
 # Project specific
-data/xml_2023/
+data/xml/
 data/icd-10/
 data/ops/
 data/metadata/

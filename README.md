@@ -35,7 +35,7 @@ docker compose up -d
 Die XML-Dateien der Qualitätsberichte können vom G-BA heruntergeladen werden:
 - [G-BA Qualitätsberichte](https://www.g-ba-qualitaetsberichte.de/)
 
-Legen Sie die XML-Dateien in `data/xml_2023/` ab.
+Legen Sie die XML-Dateien in `data/xml/` ab.
 
 ## Verwendung
 
@@ -43,7 +43,7 @@ Legen Sie die XML-Dateien in `data/xml_2023/` ab.
 
 ```bash
 # Einzelne Datei testen (Dry-Run)
-uv run gba-import --file data/xml_2023/260100147-773063000-2023-xml.xml --dry-run
+uv run gba-import --file data/xml/260100147-773063000-2023-xml.xml --dry-run
 
 # Alle Dateien importieren
 uv run gba-import

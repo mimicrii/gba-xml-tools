@@ -321,8 +321,8 @@ def main():
     parser.add_argument(
         "--xml-dir",
         type=Path,
-        default=Path("data/xml_2023"),
-        help="Directory containing XML files (default: data/xml_2023)",
+        default=Path("data/xml"),
+        help="Directory containing XML files (default: data/xml)",
     )
     parser.add_argument(
         "--xsd",
